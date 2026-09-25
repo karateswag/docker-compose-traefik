@@ -34,8 +34,6 @@ services:
       - --certificatesResolvers.cloudflare.acme.email=${ACME_EMAIL}
       - --certificatesResolvers.cloudflare.acme.storage=/acme/acme.json
       - --certificatesResolvers.cloudflare.acme.dnsChallenge.resolvers=1.1.1.1:53,1.0.0.1:53
-    labels:
-      - "com.centurylinklabs.watchtower.enable=true"
 
 volumes:
   acme:
